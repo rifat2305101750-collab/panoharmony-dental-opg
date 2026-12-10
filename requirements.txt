@@ -1,0 +1,14 @@
+# Core
+numpy
+pillow
+pyyaml
+opencv-python
+scikit-learn
+matplotlib
+imagehash
+# Deep learning
+torch
+torchvision
+timm
+ultralytics
+grad-cam  # provides pytorch_grad_cam
